@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "spp-pipeline: batch Sequence of Physical Processes analysis of oscillatory rheology data"
+authors:
+  - given-names: Alan
+    family-names: "Zeng"
+    orcid: "https://orcid.org/0009-0006-4043-995X"
+    affiliation: "University of Washington"
+  - given-names: Trevor
+    family-names: Corrigan
+    orcid: "https://orcid.org/0000-0002-1844-0376"
+    affiliation: "University of Washington"
+version: 1.0.0
+date-released: "2026-11-28"
+license: BSD-3-Clause
+repository-code: "https://github.com/alanhze/spp-pipeline"
+abstract: >-
+  spp-pipeline is a Python command-line tool for batch analysis of
+  oscillatory shear rheology data using the Sequence of Physical Processes
+  (SPP) framework. It reads rheometer Excel exports (TA Instruments TRIOS
+  format), extracts time, strain, shear rate and stress from each
+  oscillation into a separate CSV file, and runs SPPplus v2 in Fourier mode
+  on every file within a single MATLAB session via the MATLAB Engine for
+  Python. The output includes time-resolved moduli (G'_t, G''_t), phase
+  angle and related SPP measures for each oscillation. Files with
+  up-to-date results are skipped, so whole data folders can be re-processed
+  cheaply. SPPplus is developed and distributed separately by the Rogers
+  group and is not included.
+keywords:
+  - rheology
+  - large-amplitude oscillatory shear
+  - LAOS
+  - Sequence of Physical Processes
+  - SPP
+  - nonlinear viscoelasticity
+  - yielding
+  - batch processing
+  - MATLAB
+  - Python
