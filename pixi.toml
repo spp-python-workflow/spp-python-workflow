@@ -1,6 +1,6 @@
 [workspace]
 name = "spp-python-workflow"
-version = "0.1.0"
+version = "1.0.0"
 channels = ["conda-forge"]
 platforms = ["win-64", "linux-64"]
 
