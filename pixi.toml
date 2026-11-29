@@ -1,5 +1,5 @@
 [workspace]
-name = "spp-pipeline"
+name = "spp-python-workflow"
 version = "0.1.0"
 channels = ["conda-forge"]
 platforms = ["win-64", "linux-64"]
@@ -10,7 +10,7 @@ pandas = ">=2.2"
 python-calamine = ">=0.2"
 
 [pypi-dependencies]
-spp-pipeline = { path = ".", editable = true }
+spp-python-workflow = { path = ".", editable = true }
 
 # Change to match the local MATLAB version
 [feature.matlab.pypi-dependencies]
@@ -28,7 +28,7 @@ prod = ["matlab"]
 ci = ["dev"]
 
 [tasks]
-spp = "spp-pipeline"
+spp = "spp-python-workflow"
 test = "pytest"
 lint = "ruff check src tests"
 fix = "ruff check --fix src tests"

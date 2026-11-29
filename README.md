@@ -1,4 +1,4 @@
-# spp-pipeline
+# spp-python-workflow
 
 Batch-process oscillatory rheometer exports with the **Sequence of Physical
 Processes (SPP)** method. The pipeline:
@@ -28,8 +28,8 @@ SPPplus v2.1 (May 2021). It needs these files from that folder:
 ## Install
 
 ```bash
-git clone https://github.com/alanhze/spp-pipeline.git
-cd spp-pipeline
+git clone https://github.com/spp-python-workflow/spp-python-workflow.git
+cd spp-python-workflow
 pixi install
 ```
 

@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
-title: "spp-pipeline: batch Sequence of Physical Processes analysis of oscillatory rheology data"
+title: "spp-python-workflow: batch Sequence of Physical Processes analysis of oscillatory rheology data"
 authors:
   - given-names: Alan
     family-names: "Zeng"
@@ -14,9 +14,9 @@ authors:
 version: 1.0.0
 date-released: "2026-11-28"
 license: BSD-3-Clause
-repository-code: "https://github.com/alanhze/spp-pipeline"
+repository-code: "https://github.com/spp-python-workflow/spp-python-workflow"
 abstract: >-
-  spp-pipeline is a Python command-line tool for batch analysis of
+  spp-python-workflow is a Python command-line tool for batch analysis of
   oscillatory shear rheology data using the Sequence of Physical Processes
   (SPP) framework. It reads rheometer Excel exports (TA Instruments TRIOS
   format), extracts time, strain, shear rate and stress from each
