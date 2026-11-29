@@ -4,7 +4,7 @@ type: software
 title: "spp-python-workflow: batch Sequence of Physical Processes analysis of oscillatory rheology data"
 authors:
   - given-names: Alan
-    family-names: "Zeng"
+    family-names: Zeng
     orcid: "https://orcid.org/0009-0006-4043-995X"
     affiliation: "University of Washington"
   - given-names: Trevor
