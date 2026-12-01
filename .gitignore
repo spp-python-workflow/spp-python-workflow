@@ -14,8 +14,6 @@ data/
 results/
 *.xls
 *.xlsx
-*.csv
-*_SPP_*.txt
 *_SPP_*.jpg
 *.mat
 
