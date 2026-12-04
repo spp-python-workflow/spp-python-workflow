@@ -12,8 +12,6 @@ dist/
 # Research data and results
 data/
 results/
-*.xls
-*.xlsx
 *_SPP_*.jpg
 *.mat
 
